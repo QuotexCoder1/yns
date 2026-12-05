@@ -153,10 +153,6 @@
       "name": "ShahSawarTrader 30$ (Premium) 4k Remaining",
       "password": "S"
     },
-    "uid_291799": {
-      "name": "Ahmi Trader 0306 wala 20$",
-      "password": "A"
-    },
     "uid_529144": {
       "name": "WaniyaTraderAndroid30$",
       "password": "WaniaAndroid30$"
@@ -360,6 +356,10 @@
     "uid_362132": {
       "name": "SyedTrader (Premium) 100$ (ios)",
       "password": "i"
+    },
+    "uid_576778": {
+      "name": "Ahmi Trader 0306 wala 20$",
+      "password": "A"
     }
   },
   "blocked": [
