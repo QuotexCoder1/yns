@@ -205,10 +205,6 @@
       "name": "UsamaTraderMk-Usman-Pc",
       "password": "pc"
     },
-    "uid_312049": {
-      "name": "HulkTrader(ios)9k all coding",
-      "password": "h"
-    },
     "uid_864880": {
       "name": "KhattakTrader(ios)nopayment",
       "password": "ios"
@@ -363,6 +359,10 @@
     },
     "uid_733406": {
       "name": "2-HulkTrader ios update",
+      "password": "h"
+    },
+    "uid_189455": {
+      "name": "HulkTrader(ios)9k all coding",
       "password": "h"
     }
   },
