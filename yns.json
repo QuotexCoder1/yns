@@ -101,10 +101,6 @@
       "name": "SaifTraderLaptop13k",
       "password": "Laptop13k-R"
     },
-    "uid_162553": {
-      "name": "MNKTRADEROFFICIAL-Android-60$(Premium)",
-      "password": "MnkAndroid60$"
-    },
     "uid_588511": {
       "name": "ShahFaisalEagleTrader40$(Laptop)",
       "password": "Laptop"
@@ -368,6 +364,10 @@
     "uid_280975": {
       "name": "Hulktrader(pc)",
       "password": "h"
+    },
+    "uid_100850": {
+      "name": "MNKTRADEROFFICIAL-Android-60$(Premium)",
+      "password": "MnkAndroid60$"
     }
   },
   "blocked": [
