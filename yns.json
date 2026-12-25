@@ -125,10 +125,6 @@
       "name": "MySamsung",
       "password": "m"
     },
-    "uid_128297": {
-      "name": "My",
-      "password": "m"
-    },
     "uid_555343": {
       "name": "My",
       "password": "m"
@@ -372,6 +368,10 @@
     "uid_598077": {
       "name": "RaeesTrader(Android) 20$",
       "password": "r"
+    },
+    "uid_292608": {
+      "name": "My",
+      "password": "m"
     }
   },
   "blocked": [
