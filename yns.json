@@ -117,10 +117,6 @@
       "name": "MySamsung",
       "password": "m"
     },
-    "uid_555343": {
-      "name": "My",
-      "password": "m"
-    },
     "uid_131864": {
       "name": "Iosmy",
       "password": "m"
@@ -372,6 +368,10 @@
     "uid_218728": {
       "name": "UMAIR TRADER 150$ BINANCE+ANDROID+LAPTOP",
       "password": "U"
+    },
+    "uid_898229": {
+      "name": "My",
+      "password": "m"
     }
   },
   "blocked": [
