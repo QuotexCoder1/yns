@@ -1,9 +1,9 @@
 {
   "active": true,
   "password_required": true,
-  "whatsapp_active": true,
-  "floating_text": "🔥Updated🔥",
-  "floating_text_active": false,
+  "whatsapp_active": false,
+  "floating_text": "🔥Updated Available Contact Admin",
+  "floating_text_active": true,
   "users": {
     "uid_665723": {
       "name": "DanyalTraderAndroid30$",
