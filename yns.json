@@ -353,10 +353,6 @@
       "name": "MNKTRADEROFFICIAL-Android-60$(Premium)",
       "password": "MnkAndroid60$"
     },
-    "uid_731859": {
-      "name": "HASSANTRADERAndroid70$",
-      "password": "HassanTraderAndroid70$"
-    },
     "uid_439252": {
       "name": "ELTRADER-PC-LAPTOP-20$",
       "password": "e"
@@ -372,6 +368,10 @@
     "uid_806488_mum9eolt": {
       "name": "My",
       "password": "m"
+    },
+    "uid_947358": {
+      "name": "HASSANTRADERAndroid70$",
+      "password": "HassanTraderAndroid70$"
     }
   },
   "blocked": [
