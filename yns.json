@@ -229,10 +229,6 @@
       "name": "ShaheryarTrader(ios)30$",
       "password": "ios"
     },
-    "uid_403746": {
-      "name": "ELTRADER-PC-LAPTOP-20$",
-      "password": "e"
-    },
     "uid_622849": {
       "name": "JaniTraderPc30$",
       "password": "JaniTraderPcOnly"
@@ -372,6 +368,10 @@
     "uid_731859": {
       "name": "HASSANTRADERAndroid70$",
       "password": "HassanTraderAndroid70$"
+    },
+    "uid_439252": {
+      "name": "ELTRADER-PC-LAPTOP-20$",
+      "password": "e"
     }
   },
   "blocked": [
