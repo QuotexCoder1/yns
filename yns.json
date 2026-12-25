@@ -157,10 +157,6 @@
       "name": "ELT-TRADER (IPAD)",
       "password": "ipad"
     },
-    "uid_523999": {
-      "name": "ShaheryarLaptop7k",
-      "password": "Laptop5k"
-    },
     "uid_263005": {
       "name": "MalikTraderAndroid",
       "password": "m"
@@ -375,6 +371,10 @@
     },
     "uid_810714": {
       "name": "Afk Trader 15k i(os)",
+      "password": "android"
+    },
+    "uid_619140": {
+      "name": "ShaheryarAndroid7k",
       "password": "android"
     }
   },
