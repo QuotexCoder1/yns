@@ -273,10 +273,6 @@
       "name": "3-AfridiTrader Refrence 8.5k 2 device",
       "password": "1"
     },
-    "uid_967661": {
-      "name": "4-mnk trader reference 60$ 2 pc",
-      "password": "p"
-    },
     "uid_378063": {
       "name": "4-MalikTrader Pc 10k",
       "password": "pc"
@@ -376,6 +372,10 @@
     "uid_432537": {
       "name": "My apk",
       "password": "a"
+    },
+    "uid_853826": {
+      "name": "4-mnk trader reference 60$ 2 pc",
+      "password": "p"
     }
   },
   "blocked": [
@@ -399,7 +399,7 @@
     "uid_102789",
     "uid_538421",
     "uid_716971",
-    "uid_967661",
+    "uid_853826",
     "uid_175190",
     "uid_918565",
     "uid_917440",
