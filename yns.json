@@ -101,10 +101,6 @@
       "name": "SAWTrader20$ForPc",
       "password": "20$Pc"
     },
-    "uid_603331": {
-      "name": "2-IJAZTRADERAndroid(Premium)14.5k(both)(laptop)",
-      "password": "Android"
-    },
     "uid_526366": {
       "name": "IJAZAFRIDITRADERLAPTOP13K",
       "password": "Laptop13k"
@@ -384,6 +380,10 @@
     "uid_988299": {
       "name": "Bnda",
       "password": "b"
+    },
+    "uid_719897": {
+      "name": "2-IJAZTRADERAndroid(Premium)15k(both)(laptop)",
+      "password": "Android"
     }
   },
   "blocked": [
