@@ -237,10 +237,6 @@
       "name": "SyedTrader (Premium) 4000 (Laptop)",
       "password": "Laptop"
     },
-    "uid_231285": {
-      "name": "My apk",
-      "password": "a"
-    },
     "uid_279558": {
       "name": "AjTraderios",
       "password": "i"
@@ -376,6 +372,10 @@
     "uid_619140": {
       "name": "ShaheryarAndroid7k",
       "password": "android"
+    },
+    "uid_432537": {
+      "name": "My apk",
+      "password": "a"
     }
   },
   "blocked": [
