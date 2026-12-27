@@ -341,10 +341,6 @@
       "name": "Murtaza Trader Usama Refrence ios 7 device",
       "password": "m"
     },
-    "uid_163298": {
-      "name": "My",
-      "password": "m"
-    },
     "uid_459659": {
       "name": "ArsalanTrader40$(laptop)usmaa-ref",
       "password": "laptop"
@@ -388,6 +384,10 @@
     "uid_875450": {
       "name": "KhanTalhaTrader",
       "password": "k"
+    },
+    "uid_335300": {
+      "name": "My",
+      "password": "m"
     }
   },
   "blocked": [
