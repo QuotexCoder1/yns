@@ -117,10 +117,6 @@
       "name": "Iosmy",
       "password": "m"
     },
-    "uid_936554": {
-      "name": "KhanTalhaTrader",
-      "password": "k"
-    },
     "uid_862425": {
       "name": "1-DilDarAfridiAndroid50$",
       "password": "Dildar50$"
@@ -388,6 +384,10 @@
     "uid_374567": {
       "name": "Shah Trader free ios updated",
       "password": "i"
+    },
+    "uid_875450": {
+      "name": "KhanTalhaTrader",
+      "password": "k"
     }
   },
   "blocked": [
