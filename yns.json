@@ -325,10 +325,6 @@
       "name": "ELTRADER-PC-LAPTOP-20$",
       "password": "e"
     },
-    "uid_218728": {
-      "name": "UMAIR TRADER 150$ BINANCE+ANDROID+LAPTOP",
-      "password": "U"
-    },
     "uid_898229": {
       "name": "My",
       "password": "m"
@@ -388,6 +384,10 @@
     "uid_335300": {
       "name": "My",
       "password": "m"
+    },
+    "uid_923656": {
+      "name": "UMAIR TRADER 150$ BINANCE+ANDROID+LAPTOP",
+      "password": "U"
     }
   },
   "blocked": [
