@@ -101,10 +101,6 @@
       "name": "SAWTrader20$ForPc",
       "password": "20$Pc"
     },
-    "uid_526366": {
-      "name": "IJAZAFRIDITRADERLAPTOP13K",
-      "password": "Laptop13k"
-    },
     "uid_303807": {
       "name": "M",
       "password": "a"
@@ -388,6 +384,10 @@
     "uid_752994": {
       "name": "ShaheryarTrader(ios)30$",
       "password": "ios"
+    },
+    "uid_352394": {
+      "name": "IJAZAFRIDITRADERLAPTOP13K",
+      "password": "Laptop13k"
     }
   },
   "blocked": [
