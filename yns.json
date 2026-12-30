@@ -197,10 +197,6 @@
       "name": "UsmanTraderlaptop",
       "password": "u"
     },
-    "uid_654602": {
-      "name": "ShaheryarTrader(ios)30$",
-      "password": "ios"
-    },
     "uid_622849": {
       "name": "JaniTraderPc30$",
       "password": "JaniTraderPcOnly"
@@ -388,6 +384,10 @@
     "uid_218728": {
       "name": "UMAIR TRADER 150$ BINANCE+ANDROID+LAPTOP",
       "password": "Android(Premium)"
+    },
+    "uid_752994": {
+      "name": "ShaheryarTrader(ios)30$",
+      "password": "ios"
     }
   },
   "blocked": [
@@ -421,7 +421,8 @@
     "uid_665554",
     "uid_742987",
     "uid_378063",
-    "uid_504342"
+    "uid_504342",
+    "uid_619140"
   ],
   "floating_notice": {
     "enabled": true,
