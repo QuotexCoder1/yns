@@ -161,10 +161,6 @@
       "name": "UsamaTrader Laptop",
       "password": "laptop"
     },
-    "uid_635382": {
-      "name": "UsamaTraderMk-Usman-Pc",
-      "password": "pc"
-    },
     "uid_864880": {
       "name": "KhattakTrader(ios)nopayment",
       "password": "ios"
@@ -388,6 +384,10 @@
     "uid_419261": {
       "name": "2-JunaidTrader ios 5k",
       "password": "ios"
+    },
+    "uid_193038": {
+      "name": "UsamaTraderMk-Usman-Pc",
+      "password": "pc"
     }
   },
   "blocked": [
