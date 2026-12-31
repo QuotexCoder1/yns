@@ -225,10 +225,6 @@
       "name": "AjTraderios",
       "password": "i"
     },
-    "uid_783354": {
-      "name": "2-JunaidTrader android 8k",
-      "password": "a"
-    },
     "uid_635940": {
       "name": "SyedTrader (Premium) 100$ (pc)",
       "password": "p"
@@ -388,6 +384,10 @@
     "uid_352394": {
       "name": "IJAZAFRIDITRADERLAPTOP13K",
       "password": "Laptop13k"
+    },
+    "uid_515161": {
+      "name": "2-JunaidTrader ios 5k",
+      "password": "ios"
     }
   },
   "blocked": [
