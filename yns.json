@@ -41,10 +41,6 @@
       "name": "AleeTrader5k-Only One-File-Pc",
       "password": "Pc"
     },
-    "uid_655930": {
-      "name": "JK BOSS TRADER PC+IOS60$",
-      "password": "Pc"
-    },
     "uid_665554": {
       "name": "2-Tk Nawaz Trader android (Both)9k",
       "password": "Android"
@@ -388,6 +384,10 @@
     "uid_193038": {
       "name": "UsamaTraderMk-Usman-Pc",
       "password": "pc"
+    },
+    "uid_647254": {
+      "name": "JK BOSS TRADER Android 25$",
+      "password": "android"
     }
   },
   "blocked": [
@@ -424,7 +424,6 @@
     "uid_504342",
     "uid_619140",
     "uid_226555",
-    "uid_655930",
     "uid_924214",
     "uid_347712",
     "uid_00004",
